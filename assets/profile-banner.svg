@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Tharindu Nuwantha — Full-stack developer</title>
+  <desc id="desc">A dark midnight-blue developer banner with cyan and orange accents, a subtle grid, and a terminal illustration.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="0.58" stop-color="#0B1425"/>
+      <stop offset="1" stop-color="#101B2D"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D9FF"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB16B"/>
+      <stop offset="1" stop-color="#FF7043"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8BA3BD" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <ellipse cx="930" cy="145" rx="320" ry="245" fill="url(#glow)"/>
+  <path d="M0 253 C180 215 310 302 490 264 S810 215 1200 250" fill="none" stroke="url(#cyan)" stroke-opacity="0.26" stroke-width="2"/>
+  <path d="M0 270 C185 233 320 315 505 278 S840 235 1200 267" fill="none" stroke="url(#orange)" stroke-opacity="0.34" stroke-width="1.5"/>
+
+  <rect x="64" y="58" width="4" height="34" rx="2" fill="url(#cyan)"/>
+  <text x="84" y="82" fill="#9FB4C9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3">THARINDU NUWANTHA  /  SRI LANKA</text>
+  <text x="64" y="158" fill="#F4F8FC" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="750" letter-spacing="-1.6">FULL-STACK</text>
+  <text x="64" y="211" fill="url(#cyan)" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="750" letter-spacing="-1.6">DEVELOPER</text>
+  <text x="67" y="248" fill="#A9B8C9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="2.1">WEB  ·  MOBILE  ·  BACKEND  ·  AI</text>
+
+  <g transform="translate(824 48)">
+    <rect x="0" y="0" width="306" height="190" rx="15" fill="#0A111E" stroke="#29445D" stroke-width="1.4"/>
+    <path d="M0 39H306" stroke="#29445D" stroke-width="1.2"/>
+    <circle cx="21" cy="20" r="4.5" fill="#FF7A59"/>
+    <circle cx="38" cy="20" r="4.5" fill="#FFC66D"/>
+    <circle cx="55" cy="20" r="4.5" fill="#41D6C3"/>
+    <text x="78" y="24" fill="#71869C" font-family="Consolas, monospace" font-size="10">developer.ts</text>
+    <text x="23" y="75" fill="#7C8FA4" font-family="Consolas, monospace" font-size="12">01</text>
+    <text x="52" y="75" fill="#C4D2E0" font-family="Consolas, monospace" font-size="13">const <tspan fill="#67E8F9">builder</tspan> = {</text>
+    <text x="23" y="103" fill="#7C8FA4" font-family="Consolas, monospace" font-size="12">02</text>
+    <text x="52" y="103" fill="#B8C7D8" font-family="Consolas, monospace" font-size="13">  <tspan fill="#FFB16B">focus</tspan>: <tspan fill="#A7F3D0">"useful software"</tspan>,</text>
+    <text x="23" y="131" fill="#7C8FA4" font-family="Consolas, monospace" font-size="12">03</text>
+    <text x="52" y="131" fill="#B8C7D8" font-family="Consolas, monospace" font-size="13">  <tspan fill="#FFB16B">mindset</tspan>: <tspan fill="#A7F3D0">"learn + ship"</tspan></text>
+    <text x="23" y="159" fill="#7C8FA4" font-family="Consolas, monospace" font-size="12">04</text>
+    <text x="52" y="159" fill="#C4D2E0" font-family="Consolas, monospace" font-size="13">};<tspan fill="#00D9FF">_</tspan></text>
+  </g>
+
+  <circle cx="1157" cy="82" r="18" fill="none" stroke="url(#orange)" stroke-width="1.5" stroke-opacity="0.8"/>
+  <circle cx="1157" cy="82" r="5" fill="url(#orange)"/>
+  <circle cx="789" cy="243" r="4" fill="#00D9FF" opacity="0.8"/>
+  <circle cx="765" cy="221" r="2" fill="#FF8A4C" opacity="0.8"/>
+  <path d="M785 57l8-8 8 8-8 8z" fill="none" stroke="#00D9FF" stroke-opacity="0.55"/>
+</svg>
